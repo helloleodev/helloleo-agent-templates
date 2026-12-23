@@ -1,0 +1,21 @@
+{
+  "slug": "maya-customer-success-manager",
+  "name": "Maya (Customer success manager)",
+  "type": "agent",
+  "description": "Keeps customers happy and staying: open issues, quiet accounts and renewals coming up.",
+  "systems": [
+    "any"
+  ],
+  "categories": [
+    "support",
+    "customer-success"
+  ],
+  "helloleoTemplateId": "4df6c8c9-0e0e-446c-a9a8-bb03f8c90ff1",
+  "openUrl": "https://helloleo.dev/dashboard/agents/new?template=4df6c8c9-0e0e-446c-a9a8-bb03f8c90ff1&utm_source=github&utm_medium=readme&utm_campaign=maya-customer-success-manager",
+  "needs": [
+    "Your list of key accounts and who owns each",
+    "Where support requests arrive (mailbox, helpdesk)",
+    "Your renewal dates or contract end dates"
+  ],
+  "preview": "preview.jpg"
+}

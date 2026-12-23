@@ -1,0 +1,22 @@
+{
+  "slug": "claire-chief-of-staff",
+  "name": "Claire (Chief of staff)",
+  "type": "agent",
+  "description": "Keeps the week honest: priorities, follow-ups, briefs before meetings and a clear note at the end of the day.",
+  "systems": [
+    "any"
+  ],
+  "categories": [
+    "assistant",
+    "general",
+    "operations"
+  ],
+  "helloleoTemplateId": "e51658f0-13a9-4934-ae7b-62953c0a6567",
+  "openUrl": "https://helloleo.dev/dashboard/agents/new?template=e51658f0-13a9-4934-ae7b-62953c0a6567&utm_source=github&utm_medium=readme&utm_campaign=claire-chief-of-staff",
+  "needs": [
+    "Your current priorities for the quarter, in a few lines",
+    "The recurring meetings that matter, and who is in them",
+    "How you like a brief: length, what first"
+  ],
+  "preview": "preview.jpg"
+}

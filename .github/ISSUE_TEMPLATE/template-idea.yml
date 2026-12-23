@@ -1,0 +1,28 @@
+name: Template idea
+description: Suggest a new app or agent template.
+title: "feat: <short description>"
+labels: ["template idea"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - App
+        - Agent
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Odoo, NetSuite, SAP, Business Central, another ERP, or any.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What it should do
+      description: Who uses it, and the job it does for them.
+    validations:
+      required: true

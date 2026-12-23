@@ -1,0 +1,10 @@
+# Keeps the CI workflow's actions up to date. Template dependencies are
+# updated in helloleo, which is their source of truth, then exported here.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: ci

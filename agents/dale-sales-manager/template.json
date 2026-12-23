@@ -1,0 +1,20 @@
+{
+  "slug": "dale-sales-manager",
+  "name": "Dale (Sales manager)",
+  "type": "agent",
+  "description": "Keeps the pipeline honest: deals going quiet, follow-ups due and a clear weekly forecast.",
+  "systems": [
+    "any"
+  ],
+  "categories": [
+    "sales"
+  ],
+  "helloleoTemplateId": "470cf3ad-88ad-479a-b434-404506171c10",
+  "openUrl": "https://helloleo.dev/dashboard/agents/new?template=470cf3ad-88ad-479a-b434-404506171c10&utm_source=github&utm_medium=readme&utm_campaign=dale-sales-manager",
+  "needs": [
+    "Where your pipeline lives (CRM, ERP, a spreadsheet)",
+    "Your stages and what moves a deal from one to the next",
+    "This quarter's target"
+  ],
+  "preview": "preview.jpg"
+}

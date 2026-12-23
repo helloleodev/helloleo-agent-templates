@@ -1,0 +1,24 @@
+name: Problem with a template
+description: Something in a template's code or README is wrong.
+title: "fix: <template name>: <short description>"
+labels: ["bug"]
+body:
+  - type: input
+    id: template
+    attributes:
+      label: Template
+      description: The folder name, for example agents/claire-chief-of-staff.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: What you expected, and what you see instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: Steps, file and line, or a screenshot. Never paste secrets or customer data.

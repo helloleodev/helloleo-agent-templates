@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/helloleodev/helloleo-agent-templates/schema/template.schema.json",
+  "title": "helloleo template",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "slug",
+    "name",
+    "type",
+    "description",
+    "systems",
+    "categories",
+    "helloleoTemplateId",
+    "openUrl"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80
+    },
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 80
+    },
+    "type": {
+      "enum": [
+        "app",
+        "agent"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300
+    },
+    "systems": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "uniqueItems": true
+    },
+    "helloleoTemplateId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "openUrl": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "demoUrl": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "needs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "prompts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scaffold": {
+      "type": "string"
+    },
+    "preview": {
+      "type": "string",
+      "pattern": "^preview\\.(png|jpg|jpeg|webp|gif)$"
+    },
+    "exportedAt": {
+      "type": "string"
+    }
+  }
+}

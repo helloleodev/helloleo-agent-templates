@@ -1,0 +1,21 @@
+{
+  "slug": "edward-communication-manager",
+  "name": "Edward (Communication manager)",
+  "type": "agent",
+  "description": "Turns what the company does into posts, newsletters and announcements, on a steady calendar.",
+  "systems": [
+    "any"
+  ],
+  "categories": [
+    "marketing",
+    "communication"
+  ],
+  "helloleoTemplateId": "16f16335-f8b2-4e89-932f-e40b104e7e1e",
+  "openUrl": "https://helloleo.dev/dashboard/agents/new?template=16f16335-f8b2-4e89-932f-e40b104e7e1e&utm_source=github&utm_medium=readme&utm_campaign=edward-communication-manager",
+  "needs": [
+    "Two or three posts or newsletters you liked, as the reference voice",
+    "Your channels (LinkedIn page, newsletter, blog) and how often you publish",
+    "Topics you never talk about"
+  ],
+  "preview": "preview.jpg"
+}

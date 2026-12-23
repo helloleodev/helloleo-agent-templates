@@ -1,0 +1,16 @@
+{
+  "name": "helloleo-agent-templates",
+  "private": true,
+  "description": "Apps and AI agents for any ERP, built with helloleo.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "gallery": "node scripts/build-gallery.mjs",
+    "gallery:check": "node scripts/build-gallery.mjs --check",
+    "check": "npm run validate && npm run gallery:check"
+  }
+}
